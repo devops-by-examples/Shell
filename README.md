@@ -1,5 +1,5 @@
 # Shell Scripting
-#shel scripting test
+#shel scripting testing purpose
 Schell Scripts
 
 
