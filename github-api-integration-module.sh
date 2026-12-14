@@ -10,6 +10,9 @@
 #   Please provide your github token and rest api to the script as input
 #
 #
+# Update by Himanshu
+#
+#update after checkout 
 ################################
 
 if [ ${#@} -lt 2 ]; then
